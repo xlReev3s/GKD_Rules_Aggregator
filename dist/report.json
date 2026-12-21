@@ -1,17 +1,17 @@
 {
-  "version": 58,
-  "contentHash": "800f6951b628d2d2310fc63aab82adc4ebed473bf6ead3a5633499a0868d1819",
+  "version": 59,
+  "contentHash": "fc6c2e097cb08cfa0eb4c85fcd25cfdf7bd500772302acf757790e845bf8cfcb",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 667,
+      "version": 668,
       "id": 667,
       "apps": 1026,
-      "groups": 2583,
-      "kept": 2586,
+      "groups": 2585,
+      "kept": 2588,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -24,8 +24,8 @@
       "id": 86,
       "apps": 72,
       "groups": 280,
-      "kept": 215,
-      "duplicatesRemoved": 65,
+      "kept": 217,
+      "duplicatesRemoved": 63,
       "globalGroupsIgnored": 9
     },
     {
@@ -14847,6 +14847,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.android.vending",
+      "upstreamKey": 8,
+      "key": 3001
+    },
+    {
+      "source": "linarm",
       "app": "com.google.android.apps.translate",
       "upstreamKey": 4,
       "key": 2357
@@ -15519,6 +15525,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.twitter.android",
+      "upstreamKey": 16,
+      "key": 3002
+    },
+    {
+      "source": "linarm",
       "app": "com.mmbox.xbrowser",
       "upstreamKey": 1,
       "key": 2887
@@ -15564,6 +15576,12 @@
       "app": "com.google.android.gm",
       "upstreamKey": 2,
       "key": 2470
+    },
+    {
+      "source": "aoguai",
+      "app": "com.google.android.gm",
+      "upstreamKey": 3,
+      "key": 2471
     },
     {
       "source": "aoguai",
@@ -16516,6 +16534,12 @@
     {
       "source": "aoguai",
       "app": "com.max.xiaoheihe",
+      "upstreamKey": 1,
+      "key": 2677
+    },
+    {
+      "source": "aoguai",
+      "app": "com.max.xiaoheihe",
       "upstreamKey": 2,
       "key": 2678
     },
@@ -17457,6 +17481,6 @@
     }
   ],
   "apps": 1032,
-  "appGroups": 2899,
+  "appGroups": 2903,
   "globalGroups": 3
 }
