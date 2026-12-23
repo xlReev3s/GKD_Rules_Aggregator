@@ -2,13 +2,13 @@
 
 把多个规则库整合为一个固定订阅地址，并按计划自动获取更新。
 
-本项目已发布：[Reev3sX/gkd-personal-subscription](https://github.com/Reev3sX/gkd-personal-subscription)。在 GKD 的订阅页面添加：
+本项目已发布：[xlReev3s/GKD_Rules_Aggregator](https://github.com/xlReev3s/GKD_Rules_Aggregator)。在 GKD 的订阅页面添加：
 
 ```text
-https://raw.githubusercontent.com/Reev3sX/gkd-personal-subscription/main/dist/gkd.json5
+https://raw.githubusercontent.com/xlReev3s/GKD_Rules_Aggregator/main/dist/gkd.json5
 ```
 
-[更新任务与运行记录](https://github.com/Reev3sX/gkd-personal-subscription/actions/workflows/update.yml)。
+[更新任务与运行记录](https://github.com/xlReev3s/GKD_Rules_Aggregator/actions/workflows/update.yml)。
 
 ## 已选规则库
 
