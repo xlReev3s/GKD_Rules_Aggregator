@@ -1,17 +1,17 @@
 {
-  "version": 60,
-  "contentHash": "ea8520d19d7afb983f927b1111a4de8bcfb5e46e15687b541db9193f45d265a5",
+  "version": 61,
+  "contentHash": "4b3336a5c6ad45203698b53f8620352f7057d271f7e4d5180e1593e9e7ddcd1a",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 669,
+      "version": 670,
       "id": 667,
       "apps": 1026,
-      "groups": 2586,
-      "kept": 2589,
+      "groups": 2591,
+      "kept": 2594,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -6063,6 +6063,30 @@
     },
     {
       "source": "linarm",
+      "app": "com.huawei.hwread.dz",
+      "upstreamKey": 2,
+      "key": 3004
+    },
+    {
+      "source": "linarm",
+      "app": "com.huawei.hwread.dz",
+      "upstreamKey": 3,
+      "key": 3005
+    },
+    {
+      "source": "linarm",
+      "app": "com.huawei.hwread.dz",
+      "upstreamKey": 4,
+      "key": 3006
+    },
+    {
+      "source": "linarm",
+      "app": "com.huawei.hwread.dz",
+      "upstreamKey": 5,
+      "key": 3007
+    },
+    {
+      "source": "linarm",
       "app": "com.huawei.health",
       "upstreamKey": 0,
       "key": 945
@@ -6126,6 +6150,12 @@
       "app": "com.huawei.android.thememanager",
       "upstreamKey": 9,
       "key": 955
+    },
+    {
+      "source": "linarm",
+      "app": "com.huawei.android.thememanager",
+      "upstreamKey": 10,
+      "key": 3008
     },
     {
       "source": "linarm",
@@ -17487,6 +17517,6 @@
     }
   ],
   "apps": 1032,
-  "appGroups": 2904,
+  "appGroups": 2909,
   "globalGroups": 3
 }

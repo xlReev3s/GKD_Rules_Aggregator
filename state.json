@@ -1,5 +1,5 @@
 {
-  "next": 3004,
+  "next": 3009,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -3003,6 +3003,11 @@
     "[\"group\",\"linarm\",\"com.greenpoint.android.mc10086.activity\",3]": 3000,
     "[\"group\",\"linarm\",\"com.android.vending\",8]": 3001,
     "[\"group\",\"linarm\",\"com.twitter.android\",16]": 3002,
-    "[\"group\",\"linarm\",\"com.greenpoint.android.mc10086.activity\",4]": 3003
+    "[\"group\",\"linarm\",\"com.greenpoint.android.mc10086.activity\",4]": 3003,
+    "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",2]": 3004,
+    "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",3]": 3005,
+    "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",4]": 3006,
+    "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",5]": 3007,
+    "[\"group\",\"linarm\",\"com.huawei.android.thememanager\",10]": 3008
   }
 }
