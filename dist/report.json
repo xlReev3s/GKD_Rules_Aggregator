@@ -1,13 +1,13 @@
 {
-  "version": 61,
-  "contentHash": "4b3336a5c6ad45203698b53f8620352f7057d271f7e4d5180e1593e9e7ddcd1a",
+  "version": 62,
+  "contentHash": "b4150faa629a79ff146a7792559ba433dd4d6da5858e3bde27afafc59f153d7d",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 670,
+      "version": 671,
       "id": 667,
       "apps": 1026,
       "groups": 2591,
