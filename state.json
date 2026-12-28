@@ -1,5 +1,5 @@
 {
-  "next": 3009,
+  "next": 3010,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -3008,6 +3008,7 @@
     "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",3]": 3005,
     "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",4]": 3006,
     "[\"group\",\"linarm\",\"com.huawei.hwread.dz\",5]": 3007,
-    "[\"group\",\"linarm\",\"com.huawei.android.thememanager\",10]": 3008
+    "[\"group\",\"linarm\",\"com.huawei.android.thememanager\",10]": 3008,
+    "[\"group\",\"linarm\",\"com.android.chrome\",2]": 3009
   }
 }

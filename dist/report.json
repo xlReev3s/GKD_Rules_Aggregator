@@ -1,17 +1,17 @@
 {
-  "version": 62,
-  "contentHash": "b4150faa629a79ff146a7792559ba433dd4d6da5858e3bde27afafc59f153d7d",
+  "version": 63,
+  "contentHash": "eb54e172c23291b9527a9fe665ddec211faa8b06a72ae75bd22e2ad14120bf22",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 671,
+      "version": 672,
       "id": 667,
       "apps": 1026,
-      "groups": 2591,
-      "kept": 2594,
+      "groups": 2592,
+      "kept": 2595,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -384,6 +384,12 @@
       "app": "com.android.chrome",
       "upstreamKey": 1,
       "key": 60
+    },
+    {
+      "source": "linarm",
+      "app": "com.android.chrome",
+      "upstreamKey": 2,
+      "key": 3009
     },
     {
       "source": "linarm",
@@ -17517,6 +17523,6 @@
     }
   ],
   "apps": 1032,
-  "appGroups": 2909,
+  "appGroups": 2910,
   "globalGroups": 3
 }
