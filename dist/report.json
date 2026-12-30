@@ -1,17 +1,17 @@
 {
-  "version": 63,
-  "contentHash": "eb54e172c23291b9527a9fe665ddec211faa8b06a72ae75bd22e2ad14120bf22",
+  "version": 64,
+  "contentHash": "197554f6dc2ded007d08ba545da057dfa1bf0d7254ed3541a5d59d65f4d917db",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 672,
+      "version": 673,
       "id": 667,
       "apps": 1026,
-      "groups": 2592,
-      "kept": 2595,
+      "groups": 2595,
+      "kept": 2598,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -192,6 +192,12 @@
       "app": "info.muge.appshare",
       "upstreamKey": 8,
       "key": 35
+    },
+    {
+      "source": "linarm",
+      "app": "info.muge.appshare",
+      "upstreamKey": 9,
+      "key": 3010
     },
     {
       "source": "linarm",
@@ -7731,6 +7737,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.sankuai.meituan.takeoutnew",
+      "upstreamKey": 5,
+      "key": 3011
+    },
+    {
+      "source": "linarm",
       "app": "com.sankuai.meituan.dispatch.crowdsource",
       "upstreamKey": 1,
       "key": 1211
@@ -14433,6 +14445,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.chinamobile.mcloud",
+      "upstreamKey": 6,
+      "key": 3012
+    },
+    {
+      "source": "linarm",
       "app": "com.chinamworld.bocmbci",
       "upstreamKey": 1,
       "key": 2281
@@ -17523,6 +17541,6 @@
     }
   ],
   "apps": 1032,
-  "appGroups": 2910,
+  "appGroups": 2913,
   "globalGroups": 3
 }
