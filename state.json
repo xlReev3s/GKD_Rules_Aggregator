@@ -1,5 +1,5 @@
 {
-  "next": 3013,
+  "next": 3014,
   "keys": {
     "[\"category\",\"linarm\",0]": 1,
     "[\"category\",\"linarm\",1]": 2,
@@ -3012,6 +3012,7 @@
     "[\"group\",\"linarm\",\"com.android.chrome\",2]": 3009,
     "[\"group\",\"linarm\",\"info.muge.appshare\",9]": 3010,
     "[\"group\",\"linarm\",\"com.sankuai.meituan.takeoutnew\",5]": 3011,
-    "[\"group\",\"linarm\",\"com.chinamobile.mcloud\",6]": 3012
+    "[\"group\",\"linarm\",\"com.chinamobile.mcloud\",6]": 3012,
+    "[\"group\",\"linarm\",\"com.android.packageinstaller\",10]": 3013
   }
 }

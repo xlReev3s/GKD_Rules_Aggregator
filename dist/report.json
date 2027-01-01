@@ -1,17 +1,17 @@
 {
-  "version": 64,
-  "contentHash": "197554f6dc2ded007d08ba545da057dfa1bf0d7254ed3541a5d59d65f4d917db",
+  "version": 65,
+  "contentHash": "22df2789225bb951d64a8c9099eeb3d98cc24f3d6fa2d750b43f8cf2f24bfeb9",
   "sources": [
     {
       "key": "linarm",
       "repository": "Lin-arm/GKD_subscription",
       "branch": "main",
       "path": "dist/gkd.json5",
-      "version": 673,
+      "version": 674,
       "id": 667,
       "apps": 1026,
-      "groups": 2595,
-      "kept": 2598,
+      "groups": 2596,
+      "kept": 2599,
       "duplicatesRemoved": 0,
       "globalGroupsIgnored": 0
     },
@@ -9099,6 +9099,12 @@
     },
     {
       "source": "linarm",
+      "app": "com.android.packageinstaller",
+      "upstreamKey": 10,
+      "key": 3013
+    },
+    {
+      "source": "linarm",
       "app": "com.google.android.packageinstaller",
       "upstreamKey": 1,
       "key": 1425
@@ -17541,6 +17547,6 @@
     }
   ],
   "apps": 1032,
-  "appGroups": 2913,
+  "appGroups": 2914,
   "globalGroups": 3
 }
